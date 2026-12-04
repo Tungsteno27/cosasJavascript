@@ -67,7 +67,7 @@ function setupEventListeners() {
     cartItemContainer.addEventListener('click',(e)=>{
         const qtybtn = e.target.closest('.qty-btn')
         const deletebtn = e.target.closest('.delete-btn')
-
+        
         if(qtybtn){
             const id = Number(qtybtn.dataset.id);
             handleQuantityChange(id,qtybtn.classList.contains('plus'));
